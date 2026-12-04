@@ -19,11 +19,3 @@ export { app }
 
 //node js api error read
 //read about BSON data
-
-// username="kumarrohit35511_db_user"
-// pass="kA9CR9AHt5TEIV71"
-// connectionstring="mongodb+srv://kumarrohit35511_db_user:kA9CR9AHt5TEIV71@cluster0.twvfsrf.mongodb.net/"
-
-// PORT=8000
-// MONGODB_URI=mongodb+srv://kumarrohit35511_db_user:kA9CR9AHt5TEIV71@cluster0.twvfsrf.mongodb.net
-// CORS_ORIGIN=*
