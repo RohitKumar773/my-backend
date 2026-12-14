@@ -1,6 +1,6 @@
 import multer from "multer";
 
-const crypto = require('crypto')
+// const crypto = require('crypto')
 
 const storage = multer.diskStorage({
     destination: function (req, file, cb) {
@@ -11,4 +11,4 @@ const storage = multer.diskStorage({
     }
 });
 
-const upload = multer({ storage: storage })
+export const upload = multer({ storage: storage })
